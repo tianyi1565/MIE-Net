@@ -9,7 +9,7 @@ This is our Pytorch implementation for MIE-Net: Mutual Information Embedding Net
 
 * CPU or NVIDIA GPU + CUDA CuDNN
 
-* 
+  
 ![Retrieval](https://github.com/user-attachments/assets/6bc0fecb-7f97-41af-9f32-b40bdc808adc)
 
 # Testing
